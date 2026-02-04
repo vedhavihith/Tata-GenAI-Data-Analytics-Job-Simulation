@@ -25,3 +25,5 @@ This repository showcases the practical tasks completed during the
 - How data analytics supports real business decisions
 - Applying AI to predict customer risk
 - Translating technical insights into business strategy
+
+📄 Certificate of completion is included in the `certificate` folder.
